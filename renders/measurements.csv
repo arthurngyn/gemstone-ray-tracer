@@ -1,0 +1,6 @@
+mode,width,height,samples_per_pixel,max_bounces,triangles,threads,architecture,hardware,profile,render_seconds
+baseline,1280,800,16,24,234,1,aarch64,ARMv8 (64-bit) Family 8 Model 1 Revision 201  Qualcomm Technologies Inc,release,29.176011
+artifact,1280,800,16,2,234,1,aarch64,ARMv8 (64-bit) Family 8 Model 1 Revision 201  Qualcomm Technologies Inc,release,31.602957
+hero,1280,800,16,24,234,1,aarch64,ARMv8 (64-bit) Family 8 Model 1 Revision 201  Qualcomm Technologies Inc,release,58.925952
+angle,1280,800,16,24,234,1,aarch64,ARMv8 (64-bit) Family 8 Model 1 Revision 201  Qualcomm Technologies Inc,release,50.019579
+hero,960,600,4,24,234,1,aarch64,ARMv8 (64-bit) Family 8 Model 1 Revision 201  Qualcomm Technologies Inc,release,8.438721
