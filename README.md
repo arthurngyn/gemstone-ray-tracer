@@ -2,7 +2,7 @@
 
 Arthur Nguyen, CS 116A final project.
   
-Quick Note: I totally forgot about the github part of the rubric hence why my github repo is delayed and the entire project is committed at once. I've been working on the code since 12/2/26 but since I'm solo, it was easy for me to just work on the project and save it on my local machine not really needing to push code to a repo for a teamate to pick up on   
+Quick Note: I totally forgot about the github part of the rubric hence why my github repo is delayed and the entire project is committed at once. I've been working on the code since 12/2/26 but since I'm solo, it was easy for me to just work on the project and save it on my local machine not really needing to push code to a repo for a teamate to pick up on. However, I take 100% fault for not reading the rubric thoroughly enough and expect to be marked down for it. 
 
 Narrated Demo: https://www.youtube.com/watch?v=1Hg2Ye3K_Vc 
 
