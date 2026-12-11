@@ -4,6 +4,8 @@ Arthur Nguyen, CS 116A final project.
   
 Quick Note: I totally forgot about the github part of the rubric hence why my github repo is delayed and the entire project is committed at once. I've been working on the code since 12/2/26 but since I'm solo, it was easy for me to just work on the project and save it on my local machine not really needing to push code to a repo for a teamate to pick up on   
 
+Narrated Demo: https://www.youtube.com/watch?v=1Hg2Ye3K_Vc 
+
 This project extends the course Rust ray tracer with procedurally generated round brilliant gemstones. From left to right, the scene contains sapphire, pink diamond, and emerald. Each stone has 41 shared vertices and 78 triangles, for 234 triangles in total. The studio floor is an analytic plane.
 
 The implementation builds on Refraction, Meshes, Mesh Rendering, and Sampling. It uses the existing camera, film, triangle intersection, scene traversal, and Blinn-Phong shading code.
